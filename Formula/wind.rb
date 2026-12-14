@@ -1,27 +1,27 @@
-# Generated surface — written by the wind publish pipeline from tag v0.6.1.
+# Generated surface — written by the wind publish pipeline from tag v0.7.0.
 # A hand edit is drift by definition; changes belong in the generator
 # (scripts/generate-formula.ts in the source repo).
 class Wind < Formula
   desc "CLI for bracketing work sessions and connecting them to Wind Stream"
   homepage "https://github.com/windstreamai/wind-cli"
-  version "0.6.1"
+  version "0.7.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/windstreamai/wind-cli/releases/download/v0.6.1/wind-darwin-arm64"
-      sha256 "137321404536d83e40b9cd7d4f8f1fb254c6917568ae9fc5a7dac9427394f269"
+      url "https://github.com/windstreamai/wind-cli/releases/download/v0.7.0/wind-darwin-arm64"
+      sha256 "577bd747ceef0b17a2b15ab641604656863289081fbb5fde63268c234b176d16"
     end
     on_intel do
-      url "https://github.com/windstreamai/wind-cli/releases/download/v0.6.1/wind-darwin-x64"
-      sha256 "d2fab51e5e7ded3bca62fadb75e00764ba90251ce7fc4a2472f5bd698539a316"
+      url "https://github.com/windstreamai/wind-cli/releases/download/v0.7.0/wind-darwin-x64"
+      sha256 "7f4ea60ec055e954d4fc5c83d4d4d4bc6a81c1b57b360fbb8f9382dd47a95123"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/windstreamai/wind-cli/releases/download/v0.6.1/wind-linux-x64"
-      sha256 "5ead4517cfe0a8e7ae3e25dd1d675e4f6d97c1f3af0f21d3d8d55cdfaea83a06"
+      url "https://github.com/windstreamai/wind-cli/releases/download/v0.7.0/wind-linux-x64"
+      sha256 "5ac0d7d4ba5ada190a5205ced24a2fde22be649efff11f5ef5303f8cced43088"
     end
   end
 
