@@ -60,11 +60,13 @@ class Wind < Formula
     libexec_bin = libexec/"bin"
     resource("afc").stage { libexec_bin.install Dir["afc-*"].first => "afc" }
     resource("hourglass").stage { libexec_bin.install Dir["hourglass-*"].first => "hourglass" }
+    chmod 0755, [libexec_bin/"afc", libexec_bin/"hourglass"]
+    bin.install_symlink [libexec_bin/"afc", libexec_bin/"hourglass"]
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/wind --version")
-    assert_match "0.6.2", shell_output("#{libexec}/bin/afc --version")
-    assert_match "0.5.1", shell_output("#{libexec}/bin/hourglass --version")
+    assert_match "0.6.2", shell_output("#{bin}/afc -V")
+    assert_match "0.5.1", shell_output("#{bin}/hourglass -V")
   end
 end
